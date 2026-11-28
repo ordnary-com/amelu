@@ -12,11 +12,14 @@
 </p>
 
 <p align="center">
-  <strong>Email hosting on your own domain, by <a href="https://ordnary.com">Ordnary</a>.</strong>
+  <strong>Amelu has rebranded to <a href="https://yatega.cloud">Yatega Cloud</a>.</strong>
 </p>
 
+> [!IMPORTANT]
+> **This repository is archived.** Amelu is now [Yatega Cloud](https://yatega.cloud), and development continues at [github.com/yatega/app](https://github.com/yatega/app). This repository is kept for reference only and is no longer updated. Existing Amelu accounts, mailboxes and domains moved over; sign in at [console.yatega.com](https://console.yatega.com).
+
 <p align="center">
-  <a href="https://app.amelu.org"><img src="https://img.shields.io/badge/status-live-2ea44f" alt="Status: live" /></a>
+  <img src="https://img.shields.io/badge/status-archived-6e7781" alt="Status: archived" />
   <a href="https://github.com/ordnary-com/amelu/actions/workflows/go.yml"><img src="https://github.com/ordnary-com/amelu/actions/workflows/go.yml/badge.svg" alt="Go" /></a>
   <a href="https://github.com/ordnary-com/amelu/actions/workflows/edge-worker.yml"><img src="https://github.com/ordnary-com/amelu/actions/workflows/edge-worker.yml/badge.svg" alt="Edge Worker" /></a>
   <img src="https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white" alt="Go 1.26" />
@@ -26,11 +29,9 @@
 </p>
 
 <p align="center">
-  <a href="https://amelu.org">Website</a>
+  <a href="https://yatega.cloud">Yatega Cloud</a>
   &nbsp;·&nbsp;
-  <a href="https://app.amelu.org">Dashboard</a>
-  &nbsp;·&nbsp;
-  <a href="https://status.amelu.org">Status</a>
+  <a href="https://github.com/yatega/app">Current repository</a>
   &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
